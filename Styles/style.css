@@ -1,0 +1,259 @@
+/* style.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+  font-family: "Balloon";
+  src: url("../Fonts/BALLOON%20DREAMS.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+/*Navbar style start here*/
+header{
+    display: flex;
+
+    width: 100%;
+    height: 60px;
+    z-index: 1000;
+    position: fixed;
+    background: #202020;
+}
+nav{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 20px;
+
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+}
+nav ul li{
+    list-style: none;
+    font-family: Arial;
+    font-size: 1.1rem;
+    color: whitesmoke;
+    cursor: pointer;
+      transition: color 0.3s ease-in-out, text-shadow 0.6s ease-in-out;
+}
+nav ul li:hover{
+    color: black;
+    text-shadow: 
+        1px 1px 0 #fff,  /* Right-bottom shadow */
+        -1px 0 0 #fff, /* Left-top shadow */
+        0 -1px 0 #fff,  /* Right-top shadow */
+        -1px 1px 0 #fff;  /* Left-bottom shadow */
+}
+}
+/*Landing page styles start*/
+main{
+    margin: 0;
+    padding: 0;
+}
+.landingPage {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    padding-top: 60px;
+    background: url('../Images/diverse-kids-reading-books.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.hero-container {
+    background-color: rgba(95.625, 95.625, 84.15, 0.67);
+    backdrop-filter: blur(2px);
+    border-radius: 30px;
+    margin: 10px;
+    padding: 20px;
+    width: 100%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.hero-container h1{
+    font-family: 'Balloon';
+    text-align: center;
+}
+.hero-container h1 span {
+  display: inline-block;
+  font-weight: 700;
+  animation: float 3s ease-in-out infinite;
+}
+.a { color: #FF0000; }  /* Red */
+.b { color: #FF7F00; }  /* Orange */
+.c { color: #FFFF00; }  /* Yellow */
+.d { color: #00FF00; }  /* Green */
+.e { color: #0000FF; }  /* Blue */
+.f { color: #4B0082; }  /* Indigo */
+.g { color: #8B00FF; }  /* Violet */
+.h { color: #FF0000; }  /* Red */
+.i { color: #FF7F00; }  /* Orange */
+.j { color: #FFFF00; }  /* Yellow */
+.k { color: #00FF00; }  /* Green */
+.l { color: #0000FF; }  /* Blue */
+.m { color: #4B0082; }  /* Indigo */
+.n { color: #8B00FF; }  /* Violet */
+.o { color: #FF0000; }  /* Red */
+.p { color: #FF7F00; }  /* Orange */
+
+@keyframes float {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(2deg);
+  }
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+.sub-heading{
+    font-family: sans-serif;
+    font-size: 1.4rem;
+    color: white;
+    margin: 1rem 0  1rem 0;
+
+}
+.overView{
+    display: flex;
+    flex-direction: row;
+    margin: 2rem 0 0 0;
+    width: 100%;
+    height: 300px;
+    gap:  80px;
+
+}
+.overView h3{
+    font-family: 'sans-serif;';
+    font-size: 20px;
+    font-style: italic;
+    color: #F7D774;
+    text-shadow: 2px 1px 0 black;
+    
+}
+.admissions{
+    display: flex;
+    width: 300px;
+    height: 100%;
+    background-image: url('../Images/berits_open_admission2.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    transition: 0.3s ease-in-out;
+
+}
+.admissions:hover{
+    cursor: pointer;
+    transform: scale(1.169);
+}
+.cta-buttons{
+    display: flex;
+    justify-content: center;
+    height: 40px;
+    width: 100%;
+    gap: 30px;
+   
+}
+.enroll-btn{
+    padding: 20px;
+    border-radius: 10px;
+    font-family: "roboto";
+    font-size: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fec400;
+    text-shadow: 1px 1px 2px #fff;
+    color: #000;
+    border: none;
+    cursor: pointer;
+
+}
+.enroll-btn:hover{
+    background: #DAA100;
+}
+.admit-btn{
+     padding: 20px;
+    border-radius: 10px;
+    font-family: "roboto";
+    font-size: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #126038;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+.admit-btn:hover{
+    color: #FEC400;
+}
+
+/*Whatsapp Widget*/
+#whatsapp-widget {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+}
+
+.whatsapp-icon {
+    width: 60px;
+    height: 60px;
+    background-color: #25D366;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.whatsapp-icon:hover {
+    transform: scale(1.1);
+}
+
+.whatsapp-icon img {
+    width: 32px;
+}
+
+.whatsapp-box {
+    display: none;
+    position: absolute;
+    bottom: 70px;
+    width: 200px;
+    height: 100px;
+    border: 2px solid #25D366;
+    right: 0;
+    background: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.whatsapp-box p {
+    margin: 0 0 6px;
+    font-size: 14px;
+}
+.whatsapp-box a{
+    text-decoration: none;
+    color: #25D366;
+    font-weight: 700;
+}
+
+
